@@ -404,6 +404,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- <img src="https://agentsfirst.dev/favicon.ico" height="14"/> [Agents First](https://github.com/capitalthought/agentsfirst) - Public MCP server that scores any website against the [Agents First](https://agentsfirst.dev) framework — checks robots.txt, /llms.txt, /AGENTS.md, MCP Server Card, and 5 agent-readiness dimensions (0–100 → Levels 0–4). Hosted at agentsfirst.dev/mcp; also `npx -y @capitalthought/agentsfirst-mcp`.
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
